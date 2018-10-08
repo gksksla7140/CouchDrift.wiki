@@ -83,7 +83,7 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    hostingsForm: ["Hostings about cannot be blank"],
   },
   session: { currentUserId: 25 }
 }
