@@ -11,7 +11,7 @@
 * [[MVP list]]
 * [[Schema]]
 * [[Sample State]]
-* [[Frontend routes and components]]
+* [[Frontend Routes]]
 * [[Backend Routes]]
 
 
