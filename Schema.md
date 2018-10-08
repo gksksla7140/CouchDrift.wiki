@@ -29,6 +29,8 @@
 | guest_id   | integer      |    optinal,default: null |
  |city_id| integer      |   not null|
 | address  | string      |    not null|
+| long  | float      |    not null|
+| lat  | float      |    not null|
  |img     | string      |   not null |
  |rating| integer      |   default: 0 |
  |ratingCounts| integer      |   default: 0 |
