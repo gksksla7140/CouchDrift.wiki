@@ -3,7 +3,7 @@
 
 ## API Endpoints
 
-``` ### users ```
+ ### ``` users ```
    * ```GET /api/users ``` - returns the user info of displayed hostings 
    * ``` POST /api/users ``` - sign up
 
@@ -23,3 +23,9 @@
 ### ```bookings```
 * ``` POST /api/hostings/:hosting_id/bookings```-  makes a booking
 * ``` DELETE /api/hostings/:hosting_id/bookings```- deletes a booking
+
+### ```review``` 
+* ``` POST /api/hostings/:hosting_id/reviews ``` - add the review for the hosting
+* ``` DELETE /api/hostings/:hosting_id/reviews/:review_id ``` -deletes the review if you are the author of the rivew
+
+* ``` PATCH /api/hostings/:hosting_id/reviews/:review_id ``` - edit the review if you are the author of the review
