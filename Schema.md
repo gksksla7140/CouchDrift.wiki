@@ -20,6 +20,8 @@
 
 
 
+
+
 ## ```hostings```
 
 | Column Name  |  Data Type   |  Details  |
@@ -35,6 +37,10 @@
  |rating| integer      |   default: 0 |
  |ratingCounts| integer      |   default: 0 |
 |description| string      |   not null |
+* ```city_id``` refers to ```cities```
+* ``` host_id``` refers to ```users```
+* ```guest_id``` refers to ```users```
+
 
 
 
@@ -48,6 +54,8 @@
  |start_date| date      |   not null|
 | end_date  | date      |    not null|
  |status     | string      |   default: PENDING|
+```hosting_id``` refers to ```hostings```
+```guest_id``` refers to ```users```
 
 
 ## ```necessities``` 
@@ -67,8 +75,10 @@
 |maxGuests    | integer      |   default: 1|
 |electricity    | boolean      |   default: false|
 |kitchen    | boolean      |   default: false|
+```hostings_id```  refers to ```hostings```
 
-## ```city```
+
+## ```cities```
 
 | Column Name  |  Data Type   |  Details  |
 | ------------- |:-------------:| -----:|
