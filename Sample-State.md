@@ -18,7 +18,7 @@
      
       },
     },
-    host: {
+    users: {
       11: {
         id: 11,
         username: "Give_Me_MYPillow123",
@@ -29,10 +29,8 @@
         sex: M,
         age: 14,
         
-      },
-    },
-    guest: {
-        25: {
+   
+       25: {
         id: 25,
         username: "LovePillow!",
         hostingsId: [4],
@@ -44,7 +42,7 @@
 
       }
     },
-    booking: {
+    bookings: {
 
      14: {
         id: 14,
