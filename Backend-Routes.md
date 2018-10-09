@@ -21,5 +21,5 @@
 * ``` DELETE /api/hostings/:id``` delete a hosting
 
 ### ```bookings```
-*``` POST /api/hostings/:hosting_id/bookings```-  makes a booking
+* ``` POST /api/hostings/:hosting_id/bookings```-  makes a booking
 * ``` DELETE /api/hostings/:hosting_id/bookings```- deletes a booking
