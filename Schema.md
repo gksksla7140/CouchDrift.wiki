@@ -47,7 +47,7 @@
 
 
 
-## ```booking``` 
+## ```bookings``` 
 
 | Column Name  |  Data Type   |  Details  |
 | ------------- |:-------------:| -----:|
