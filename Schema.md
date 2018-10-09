@@ -1,4 +1,4 @@
-# Schema 
+# ```Schema```
 
 
 ## Users
@@ -20,7 +20,7 @@
 
 
 
-## hostings
+## ```hostings```
 
 | Column Name  |  Data Type   |  Details  |
 | ------------- |:-------------:| -----:|
@@ -38,7 +38,7 @@
 
 
 
-## booking 
+## ```booking``` 
 
 | Column Name  |  Data Type   |  Details  |
 | ------------- |:-------------:| -----:|
@@ -50,7 +50,7 @@
  |status     | string      |   default: PENDING|
 
 
-## necessities 
+## ```necessities``` 
 
 | Column Name  |  Data Type   |  Details  |
 | ------------- |:-------------:| -----:|
@@ -68,7 +68,7 @@
 |electricity    | boolean      |   default: false|
 |kitchen    | boolean      |   default: false|
 
-## city
+## ```city```
 
 | Column Name  |  Data Type   |  Details  |
 | ------------- |:-------------:| -----:|
