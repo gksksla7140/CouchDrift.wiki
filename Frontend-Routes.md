@@ -4,10 +4,9 @@
 
     * ```App```
         * ```navBar```
-        * ```main```
-            * ```map ```
-            * ```hostingindexlist```
-            * ```hosting status ```
+        * ```map ```
+         * ```hostingindexlist```
+         * ```hosting status ```
         * ```footer```
 
 
@@ -16,29 +15,27 @@ The following routes, defined in App, will render components between NavBar and 
 * ```/```
    * ```Home Page```
 * ```/login```
-   * ```sessionform```
+   * ```Sessionform```
 * ```/signup```
-   * ```sessionform```
-* ```/login```
-   * ```sessionform```
+   * ```Sessionform```
 * ```/hostings```
-   * ```map```
-   * ```hostingIndex```
-      * ```hostingIndexItem```
+   * ```Map```
+   * ```HostingIndex```
+      * ```HostingIndexItem```
 * ```/users/:userId```
-   * ```profile info```
-   * ```user's hostingIndex```
-       * ```hostingIndexItem```
-   * ```user's bookingIndex```
-       * ```bookingIndexItem```
+   * ```ProfileInfo```
+   * ```UserhostingIndex```
+       * ```HostingIndexItem```
+   * ```UserBookingIndex```
+       * ```BookingIndexItem```
 * ```/hostings/new```
-   * ```hosting form```
-* ```/booking/new```
-   * ```new booking form```
-* ```hostings/hostingId```
-    * ```hosting Show ```
-    * ```new booking form```
-* ```hostings/id/edit```
-    *  ```hosting form```
+   * ```HostForm```
+* ```/bookings/new```
+   * ```BookForm```
+* ```/hostings/:hostingId```
+    * ```HostShow ```
+    * ```Link to BookForm```
+* ```/hostings/hostId/edit```
+    *  ```HostForm```
 
 ```
