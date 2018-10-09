@@ -25,7 +25,7 @@
 | ------------- |:-------------:| -----:|
 | ```id       ```    | integer   | not null, primary key|
 | ```hosting_id  ```     | integer     |   not null, indexed |
- |```user_id``` | integer      |   not null|
+ |```author_id``` | integer      |   not null|
 | ```title ``` | string      |    not null|
 | ```body ``` | text      |    not null|
 | ```created_at ``` | date      |    not null|
