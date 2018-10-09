@@ -4,7 +4,7 @@
 {
   entities: {
     hostings: {
-      1: {
+     1: {
         id: 1,
         guest_id: 12,
         host_id: 2,
@@ -46,7 +46,7 @@
     },
     booking: {
 
-         14: {
+     14: {
         id: 14,
         hosting_id: 1,
         guest_id: 25,
@@ -57,7 +57,7 @@
     }
 
     necessities: {
-         17: {
+     17: {
         id: 17,
         hosting_id: 1,
         wifi: true,
