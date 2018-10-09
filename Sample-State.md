@@ -32,8 +32,7 @@
       },
     },
     guest: {
-      25: {
-         25: {
+        25: {
         id: 25,
         username: "LovePillow!",
         hostings_id: [4],
@@ -46,7 +45,7 @@
       }
     },
     booking: {
-      14: {
+
          14: {
         id: 14,
         hosting_id: 1,
@@ -58,7 +57,6 @@
     }
 
     necessities: {
-      17: {
          17: {
         id: 17,
         hosting_id: 1,
