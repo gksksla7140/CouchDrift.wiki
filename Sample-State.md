@@ -6,9 +6,9 @@
     hostings: {
      1: {
         id: 1,
-        guest_id: 12,
-        host_id: 2,
-        city_id: 4,
+        guestId: 12,
+        hostId: 2,
+        cityId: 4,
         long: 2.344,
         lat: -79.3939,
         img: www.img.com,
@@ -22,7 +22,7 @@
       11: {
         id: 11,
         username: "Give_Me_MYPillow123",
-        hostings_id: [1,3],
+        hostingsId: [1,3],
         fname: 'Jenny',
         lname: 'Isthatyou',
         about: 'I voted for no one',
@@ -35,7 +35,7 @@
         25: {
         id: 25,
         username: "LovePillow!",
-        hostings_id: [4],
+        hostingsId: [4],
         fname: 'Forest',
         lname: 'Gumppy',
         about: 'I voted everyone',
@@ -48,10 +48,10 @@
 
      14: {
         id: 14,
-        hosting_id: 1,
-        guest_id: 25,
-        start_date: Nov 13 2004
-        end_date: Nov 15 2004,
+        hostingId: 1,
+        guestId: 25,
+        startDate: Nov 13 2004
+        endDate: Nov 15 2004,
         status: approved,
       }
     }
@@ -59,7 +59,7 @@
     necessities: {
      17: {
         id: 17,
-        hosting_id: 1,
+        hostingId: 1,
         wifi: true,
         shower: true,
         bathroom: true,
@@ -67,7 +67,7 @@
         tv: true,
         electricity: true,
         laundry: true,
-        max_guest: true,
+        maxGuest: true,
         kitchen: true,
       }
     }
